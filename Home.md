@@ -25,7 +25,6 @@ Welcome to the tachyos wiki!
 
 ## To-Do
  + Full re-work with Rust programming language
- + Remove HAL Implementation
  + Provides CMSIS-OS API Layer
 
 
