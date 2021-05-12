@@ -1,18 +1,18 @@
 Welcome to the tachyos wiki!
 
-##About
- >This project is started as personal interest in real-time operating system. I have built this from the scratch while enjoying hopping various topics in operating system. although this project is still its infant stage and required to be tested extensively. it functions normally for a few ported target.
-###Motivation   
+## About
+> This project is started as personal interest in real-time operating system. I have built this from the scratch while enjoying hopping various topics in operating system. although this project is still its infant stage and required to be tested extensively. it functions normally for a few ported target.
+### Motivation   
  + Light weight & simple design for ease of use (minimize learning curve)
  + Support dynamic loading of an application program
  + Support remote debugging and profiling of system performance (distributed node device in mind)
 
-##Target Supported  
+## Target Supported  
  + STM32F40x (ARM Cortex-M4)
  + STM32F41x (ARM Cortex-M4)
  + STM32F20x (ARM Cortex-M3)
 
-##Build Environment   
+## Build Environment   
  project is developed with eclipse IDE with ARM Cross compile tool (toolchain and plugin)
  + arm gcc cross compiler  (ver: 4.9-2014q4 rel)    
    link : [GCC ARM Embedded in Launchpad] (https://launchpad.net/gcc-arm-embedded)   
@@ -23,10 +23,9 @@ Welcome to the tachyos wiki!
 
 
 
-##To-Do
-> 
- + Implementing Memory Management in layered fashion with various MPU / MMU hardware support in mind  
- + Implementing Libc alternative to newlibc provided with ARM gcc toolchain   
- + Documentation Work for project
+## To-Do
+ + Full re-work with Rust programming language
+ + Remove HAL Implementation
+ + Provides CMSIS-OS API Layer
 
 
